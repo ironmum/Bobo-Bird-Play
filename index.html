@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>Bobo Bird · 波波的小家</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="three.min.js"></script>
+  <script defer src="room.js"></script>
+  <script defer src="wings.js"></script>
+  <script defer src="bird-study.js"></script>
+  <script defer src="walk-study.js"></script>
+  <script defer src="daily-study.js"></script>
+  <script defer src="timing.js"></script>
+  <script defer src="calls.js"></script>
+  <script defer src="sound.js"></script>
+  <script defer src="table.js"></script>
+  <script defer src="main.js"></script>
+</head>
+<body>
+<main>
+  <canvas tabindex="0" aria-label="波波的桌面。拖动空白处旋转，滚轮或双指缩放，回车与波波互动。">请使用支持 WebGL 的浏览器。</canvas>
+  <header>
+    <h1><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M6 34q6-6 6-17C12 2 31 2 31 16c2 20-12 19-25 18Z" fill="#fcf4db"/><path d="M8 33Q24 35 25 19Q14 16 8 33Z" fill="#92bcbc"/><path d="M30 12q8 2 4 8l-5-4" fill="#f6a183"/><circle cx="25.5" cy="13" r="2" fill="#2b4142"/></svg>Bobo Bird</h1>
+    <div class="actions">
+      <div id="audio">
+        <button id="mute" aria-label="静音" title="声音"><svg viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3Z"/><path class="on" d="M16 8q4 4 0 8m3-11q7 7 0 14"/><path class="off" d="m16 9 6 6m0-6-6 6"/></svg></button>
+        <input id="volume" type="range" min="0" max="1" step=".01" value=".55" aria-label="音量">
+      </div>
+      <button id="reset" title="恢复视角" aria-label="恢复视角"><svg viewBox="0 0 24 24"><path d="M4 9a8.5 8.5 0 1 1 .4 7M4 4v5h5"/><circle cx="12" cy="12" r="2.5"/></svg></button>
+    </div>
+  </header>
+  <footer>
+    <p role="status">波波正在醒来…</p>
+    <nav aria-label="互动方式">
+      <button data-mode="pet" aria-pressed="true"><svg viewBox="0 0 32 32"><path d="M9 28 3 18q-1-4 3-3l4 4V8a2 2 0 0 1 4 0v7-10a2 2 0 0 1 4 0v10-8a2 2 0 0 1 4 0v9-5a2 2 0 0 1 4 0v8q0 5-4 9Z"/></svg>抚摸</button>
+      <button data-mode="finger" aria-pressed="false"><svg viewBox="0 0 32 32"><path d="M29 11H6a2.5 2.5 0 0 0 0 5h9q-3 2 0 4-2 3 1 4-1 4 4 4h9M15 16h5m-5 4h4m-3 4h3M7 4l1 3m6-1 2-3m5 5 3-2"/></svg>手指</button>
+      <button data-mode="stick" aria-pressed="false"><svg viewBox="0 0 32 32"><path d="m4 27 3-7L23 4q2-2 5 1 2 2 0 4L12 25l-8 2Zm3-7 5 5m8-18 5 5"/></svg>小棍</button>
+      <button data-mode="feed" aria-pressed="false"><svg viewBox="0 0 32 32"><path d="M3 16h26q-2 11-13 11T3 16Zm3 0q1-6 7-4 4-6 8 0 5-2 5 4M10 27h12M12 4l2 2m6 0 1-2M5 8l2 1"/></svg>喂食</button>
+      <button data-mode="bath" aria-pressed="false"><svg viewBox="0 0 32 32"><path d="M3 18q5-4 9 0t8 0q4-4 9 0-2 10-13 10T3 18Zm16-9a4 4 0 0 1-8 0l4-6Zm6-2-2 4M5 9l1 3"/></svg>洗澡</button>
+    </nav>
+  </footer>
+</main>
+</body>
+</html>
